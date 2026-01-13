@@ -1,0 +1,63 @@
+## Dotnet / F# build outputs
+bin/
+obj/
+out/
+publish/
+
+## Rider / JetBrains
+.idea/
+
+## Visual Studio / VS Code
+.vs/
+.vscode/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.fsproj.user
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+
+## Dotnet publish / runtime artifacts
+**/R2R/
+**/publish/
+
+## AWS / Lambda artifacts
+# packaged artifacts, local publish output
+*.zip
+*.aws-sam/*
+
+## Logs, temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Environment / secrets
+.env
+local.settings.json
+secrets.json
+
+## Databases
+*.db
+*.sqlite
+
+## Misc
+dist/
+node_modules/
+
+# Ignore IntelliJ idea workspace files
+/.idea/
+
+# Keep the repo clean of common editor/tool cruft
+*.swp
+*.bak
+~*
